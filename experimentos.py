@@ -105,7 +105,7 @@ def executar():
     pasta = RAIZ / "resultados"
     pasta.mkdir(exist_ok=True)
     padroes = np.loadtxt(RAIZ / "dados" / "digitos.txt", dtype=np.uint8).T
-    alvos = np.eye(len(DIGITOS))
+    alvos = np.loadtxt(RAIZ / "dados" / "saidas.txt").T
     conjuntos = [ensaios_ruido(padroes, nivel) for nivel in NIVEIS]
     avaliar_referencias(padroes, conjuntos, pasta)
     execucoes, resumos, confusoes, exemplos, historicos = [], [], [], [], []

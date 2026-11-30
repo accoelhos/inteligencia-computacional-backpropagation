@@ -13,7 +13,14 @@ python -m pip install -r requirements.txt
 python experimentos.py
 ```
 
-O script recria os CSVs e gráficos em [resultados](resultados). São dez inicializações por configuração, com sementes de 0 a 9. As taxas de aprendizagem e os valores de momentum correspondem aos cinco pares mostrados no PDF. O treinamento usa apenas os dez padrões originais transcritos em [dados/digitos.txt](dados/digitos.txt), cujas colunas estão na ordem 1, 2, …, 9, 0.
+O script recria os CSVs e gráficos em [resultados](resultados). São dez inicializações por configuração, com sementes de 0 a 9. As taxas de aprendizagem e os valores de momentum correspondem aos cinco pares mostrados no PDF.
+
+## Dados de entrada e saídas esperadas
+
+- [dados/digitos.txt](dados/digitos.txt) guarda a matriz 20 × 10 de entrada. Cada coluna contém os 20 pixels de um dígito, lidos linha a linha na grade 5 × 4.
+- [dados/saidas.txt](dados/saidas.txt) guarda a matriz 10 × 10 de saídas esperadas. A coluna de cada dígito tem valor 1 na posição da classe correta e 0 nas demais.
+
+Nos dois arquivos, as colunas seguem a ordem 1, 2, …, 9, 0. O Python carrega as duas matrizes diretamente dos arquivos de texto.
 
 ## Resultados
 
